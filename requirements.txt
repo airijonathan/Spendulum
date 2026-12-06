@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas>=2.2
+plotly>=5.20
+fpdf2>=2.7.9
+matplotlib>=3.8
+pytest>=8.0

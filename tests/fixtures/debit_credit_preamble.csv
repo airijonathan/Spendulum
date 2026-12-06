@@ -1,0 +1,10 @@
+Account Statement
+Account Number:,****1234
+Period:,11/01/2026 to 11/30/2026
+
+Transaction Date,Details,Withdrawals,Deposits,Balance
+11/01/2026,STARBUCKS STORE 1234,5.75,,"1,994.25"
+11/03/2026,PAYROLL ACME CORP,,"3,200.00","5,194.25"
+11/15/2026,WHOLE FOODS MARKET,"1,120.40",,"4,073.85"
+11/28/2026,NETFLIX.COM,15.49,,"4,058.36"
+,Closing balance,,,"4,058.36"
