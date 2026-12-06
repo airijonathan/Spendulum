@@ -1,12 +1,14 @@
 # 💸 Spendulum
 
+[![tests](https://github.com/airijonathan/Spendulum/actions/workflows/tests.yml/badge.svg)](https://github.com/airijonathan/Spendulum/actions/workflows/tests.yml)
+
 **Turn bank-statement CSVs into a budget dashboard and a monthly PDF report.**
 
 Spendulum reads the CSV export from any bank, sorts every transaction into a spending
 category, compares spending with budgets you can change at any time, and produces a
 downloadable monthly report. It's built entirely in Python with pandas and Streamlit.
 
-<!-- Add your live link once deployed:  **[Try the live demo →](https://your-app.streamlit.app)** -->
+**[▶ Try the live demo →](https://spendulum.streamlit.app/)**  (click *Load sample data*, no bank file needed)
 
 ![Budget dashboard](docs/screenshots/dashboard.png)
 
@@ -27,8 +29,8 @@ downloadable monthly report. It's built entirely in Python with pandas and Strea
 ## Try it
 
 ```bash
-git clone https://github.com/<your-username>/spendulum.git
-cd spendulum
+git clone https://github.com/airijonathan/Spendulum.git
+cd Spendulum
 python -m venv .venv
 .venv\Scripts\activate          # Windows   (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
